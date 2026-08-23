@@ -1,12 +1,12 @@
 # Template file for 'zotero-bin'
 pkgname=zotero-bin
-version=8.0.1
+version=10.0
 revision=1
 archs="x86_64"
 wrksrc="Zotero_linux-x86_64"
 
 distfiles="https://download.zotero.org/client/release/${version}/Zotero-${version}_linux-x86_64.tar.xz"
-checksum=9749708c5b66386069b3ca96ae8199de9283248503535fbcf30851a8776aac80
+checksum=fad10b2bee0b6178248a0ffb7b4add0bc2b1e71088f47d5549423e1cc80034b8
 
 short_desc="Zotero reference manager (official upstream binary)"
 maintainer="yourname <you@example.invalid>"
